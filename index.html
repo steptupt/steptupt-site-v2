@@ -1,0 +1,485 @@
+<!--
+  ===================== STEPTUPT | PUBLIC SHELL =====================
+  File: /index.html
+  Purpose: Web Systems & Digital Architecture — studio landing page.
+  Owner: STEPTUPT LLC
+  Version: v2.0.0
+  Stage: Public Shell (Web Studio Edition)
+  Notes: Local-only assets, strict CSP, no inline scripts.
+  Last-Touched: 2025-11-22
+  ===================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- ===== Meta & Basics ===== -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>STEPTUPT — Web Systems & Digital Architecture</title>
+    <meta
+      name="description"
+      content="STEPTUPT designs and builds web systems, digital architecture, and calm, durable websites that scale with your ideas."
+    />
+    <meta name="author" content="STEPTUPT" />
+    <meta name="theme-color" content="#050806" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- ===== Strict CSP (local assets only) ===== -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+        default-src 'self';
+        img-src 'self' data:;
+        style-src 'self';
+        script-src 'self';
+        font-src 'self' data:;
+        connect-src 'self';
+        base-uri 'self';
+        form-action 'self';
+        frame-ancestors 'none';
+        object-src 'none';
+        upgrade-insecure-requests
+      "
+    />
+
+    <!-- ===== Favicons ===== -->
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="/assets/icons/favicons/favicon.ico"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/icons/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/assets/icons/favicons/favicon-16x16.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/assets/icons/favicons/apple-touch-icon.png"
+    />
+
+    <!-- ===== Fonts ===== -->
+    <link
+      rel="preload"
+      href="/assets/fonts/webfonts/Mokoto-GlitchMark2.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/webfonts/RocaTwo-Th.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <!-- ===== Styles ===== -->
+    <link rel="stylesheet" href="/assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css?v=2.0.0" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#hero" class="brand" aria-label="STEPTUPT home">
+          <div class="brand-mark">
+            <img
+              src="/assets/images/steptupt-logo.png"
+              alt="STEPTUPT logo"
+              class="brand-logo"
+            />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">STEPTUPT</span>
+            <span class="brand-tagline">Web Systems & Digital Architecture</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <button
+            class="nav-toggle"
+            aria-label="Toggle navigation"
+            aria-controls="primary-links"
+            aria-expanded="false"
+          >
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+          </button>
+
+          <ul class="nav-links" id="primary-links">
+            <li><a href="#services" data-link>Services</a></li>
+            <li><a href="#systems" data-link>Systems</a></li>
+            <li><a href="#work" data-link>Work</a></li>
+            <li><a href="/pages/under-construction.html">Music</a></li>
+            <li><a href="#about" data-link>About</a></li>
+            <li><a href="#contact" data-link>Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= ICON SPRITE ================= -->
+    <svg
+      aria-hidden="true"
+      width="0"
+      height="0"
+      style="position: absolute; left: -9999px; overflow: hidden"
+    >
+      <symbol id="ico-instagram" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7m5 3a6 6 0 1 1 0 12a6 6 0 0 1 0-12m0 2.2a3.8 3.8 0 1 0 0 7.6a3.8 3.8 0 0 0 0-7.6M18.5 6.5a1 1 0 1 1-2 0a1 1 0 0 1 2 0Z"
+        />
+      </symbol>
+      <symbol id="ico-youtube" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2A31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8M9.6 15.5V8.5L15.8 12z"
+        />
+      </symbol>
+      <symbol id="ico-tiktok" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M21 8.5c-2.7 0-5.1-1.6-6.1-4v10.1a5.6 5.6 0 1 1-5.6-5.6c.4 0 .8 0 1.2.1v2A3.6 3.6 0 1 0 12.9 16V2h2.1c.6 2.5 2.9 4.4 5.6 4.6v1.9Z"
+        />
+      </symbol>
+    </svg>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section id="hero" class="section hero" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+          <div class="hero-copy card hero-card">
+            <span class="hero-pill">PHASE 1 · WEB STUDIO SHELL</span>
+            <h1 id="hero-title">Web systems that actually hold weight.</h1>
+            <p>
+              STEPTUPT builds calm, durable web architecture — from simple
+              landing pages to systems that play nicely with the rest of your
+              life and business.
+            </p>
+            <ul class="hero-list">
+              <li>Focused web design & development</li>
+              <li>Clean structure, no gimmicks</li>
+              <li>Built to expand, not collapse</li>
+            </ul>
+            <div class="hero-actions">
+              <a href="#services" class="btn primary" data-link
+                >View services</a
+              >
+              <a href="#contact" class="btn" data-link>Book a call</a>
+            </div>
+          </div>
+
+          <aside class="hero-side card">
+            <h2 class="eyebrow">Fast snapshot</h2>
+            <ul class="bullet-list">
+              <li>Solo studio — one brain, full attention.</li>
+              <li>From idea → wireframe → working site.</li>
+              <li>UPT-style systems thinking under the hood.</li>
+            </ul>
+            <p class="small-note">
+              You don’t need the full theory on day one — just a site that
+              behaves itself.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES ================= -->
+      <section id="services" class="section" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="services-title">Services</h2>
+            <p>
+              Clear offers, no mystery pricing. Start small and layer on when it
+              makes sense.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card service-card">
+              <h3>Foundation Site</h3>
+              <p>
+                A focused, fast site with the essentials: home, about, contact,
+                and one primary offer.
+              </p>
+              <ul class="bullet-list">
+                <li>Mobile-first layout</li>
+                <li>Brand-aligned color & type</li>
+                <li>Basic analytics-ready structure</li>
+              </ul>
+            </article>
+
+            <article class="card service-card">
+              <h3>System Upgrade</h3>
+              <p>
+                Take a messy existing site and rebuild it around structure,
+                clarity, and maintainability.
+              </p>
+              <ul class="bullet-list">
+                <li>Refactor layout & navigation</li>
+                <li>Clean, readable code</li>
+                <li>Preparation for future features</li>
+              </ul>
+            </article>
+
+            <article class="card service-card">
+              <h3>Custom Architecture</h3>
+              <p>
+                When you need more than a “pretty page” — systems, flows, and
+                logic behind the UI.
+              </p>
+              <ul class="bullet-list">
+                <li>Information architecture</li>
+                <li>Component libraries & patterns</li>
+                <li>Future-dev friendly structure</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SYSTEMS ================= -->
+      <section id="systems" class="section" aria-labelledby="systems-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="systems-title">Systems, not just pages</h2>
+            <p>
+              Under the hood, STEPTUPT sites are built like frameworks: tuned
+              for stability, clarity, and expansion.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>Architecture</h3>
+              <p>
+                Navigation, sections, and content are treated like a system —
+                not random blocks thrown on a canvas.
+              </p>
+              <ul class="bullet-list">
+                <li>Logical URL + folder structure</li>
+                <li>Shared components and tokens</li>
+                <li>Easy to hand off or grow later</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Workflow</h3>
+              <p>
+                You get a simple process: discovery, structure, build, review,
+                refine. No chaos, no guessing.
+              </p>
+              <ul class="bullet-list">
+                <li>Asynchronous-friendly communication</li>
+                <li>Visible milestones</li>
+                <li>Documented decisions</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= WORK / PORTFOLIO ================= -->
+      <section id="work" class="section" aria-labelledby="work-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="work-title">Current workbench</h2>
+            <p>
+              Early-stage studio. The showcase will grow, but here’s what’s in
+              motion.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>STEPTUPT.com</h3>
+              <p>
+                This site is the first live layer of a larger web systems
+                ecosystem.
+              </p>
+              <span class="badge-soft">In active development</span>
+            </article>
+
+            <article class="card">
+              <h3>Music Microsite</h3>
+              <p>
+                A dedicated hub for releases, liner notes, and process stories —
+                wired into the same system.
+              </p>
+              <a class="badge-link" href="/pages/under-construction.html"
+                >View placeholder</a
+              >
+            </article>
+
+            <article class="card">
+              <h3>Framework Library</h3>
+              <p>
+                Internal patterns and shortcut notes that make future
+                builds faster and safer.
+              </p>
+              <span class="badge-soft">Internal library</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="about-title">About STEPTUPT</h2>
+            <p>
+              Part developer, part systems designer. The job: make the internet
+              feel less chaotic, one site at a time.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <h3>How I think</h3>
+              <p>
+                I see websites as living systems — structure, feedback, and flow
+                instead of random pages stitched together.
+              </p>
+              <p>
+                That means I care about how your navigation feels, how your copy
+                reads, and how easy it is to maintain over years, not weeks.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>How we work</h3>
+              <p>
+                We move in clear passes: define, design, build, review, refine.
+                You always know what’s happening and why.
+              </p>
+              <ul class="bullet-list">
+                <li>Plain-language communication</li>
+                <li>Respect for your time and energy</li>
+                <li>Long-term mindset, not quick churn</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="contact-title">Start a conversation</h2>
+            <p>
+              Short and specific is perfect. A couple of sentences about where
+              you’re at and what you’d like to build.
+            </p>
+          </div>
+
+          <form
+            class="contact-form card"
+            id="contact-form"
+            name="signal"
+            method="POST"
+            action="/.netlify/functions/submit"
+            data-steptupt-form
+            autocomplete="off"
+            novalidate
+          >
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="topic">Project type</label>
+              <select id="topic" name="topic" required>
+                <option value="">Choose one</option>
+                <option value="new-site">New site</option>
+                <option value="rebuild">Rebuild / refactor</option>
+                <option value="systems">Architecture / systems</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Note</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Where are you stuck, and what would make the next step easier?"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn primary">Send message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> STEPTUPT. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#top" data-link>Back to top</a>
+          <a href="/pages/under-construction.html">Music</a>
+        </div>
+        <div class="footer-socials" aria-label="Social links">
+          <span>Connect:</span>
+          <a
+            href="https://instagram.com/steptupt"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+          >
+            <svg width="18" height="18" aria-hidden="true">
+              <use href="#ico-instagram"></use>
+            </svg>
+          </a>
+          <a
+            href="https://youtube.com/@steptupt"
+            target="_blank"
+            rel="noopener"
+            aria-label="YouTube"
+          >
+            <svg width="18" height="18" aria-hidden="true">
+              <use href="#ico-youtube"></use>
+            </svg>
+          </a>
+          <a
+            href="https://tiktok.com/@steptupt"
+            target="_blank"
+            rel="noopener"
+            aria-label="TikTok"
+          >
+            <svg width="18" height="18" aria-hidden="true">
+              <use href="#ico-tiktok"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== Scripts ===== -->
+    <script src="/assets/js/script.js?v=2.0.0" defer></script>
+    <script src="/assets/js/forms.js?v=2.0.0" defer></script>
+  </body>
+</html>
