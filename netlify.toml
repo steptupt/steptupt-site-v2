@@ -1,0 +1,20 @@
+# ===============================================================
+# STEPTUPT | Netlify Config
+# Version: v2.0.0
+# Purpose: Define build/output folders & Netlify Functions path
+# Owner: STEPTUPT LLC
+# Last-Touched: 2025-11-28
+# ===============================================================
+
+[build]
+  publish = "."         # Root folder is the public site
+  functions = "netlify/functions"
+
+# Ensure clean functions environment
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = []
+
+# Optional: future environment variable example
+# [build.environment]
+#   ALLOWED_ORIGINS = "https://steptupt.com"
